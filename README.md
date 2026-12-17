@@ -10,9 +10,9 @@ My name is Rafał Wesołowski, I'm a developer evangelist at valantic CEC Deutsc
 
 #### 👷 Check out what I'm currently working on
 
-- [wesolowski/radiofy](https://github.com/wesolowski/radiofy) -  (today)
+- [wesolowski/radiofy](https://github.com/wesolowski/radiofy) -  (1 day ago)
 - [wesolowski/fritz-netwatch](https://github.com/wesolowski/fritz-netwatch) -  (2 weeks ago)
-- [valantic-CEC-Deutschland-GmbH/md2docx](https://github.com/valantic-CEC-Deutschland-GmbH/md2docx) - Evaluierte Anforderung für Repository-BeschreibungConverts Markdown to Word (.docx) with valantic CI styles (3 weeks ago)
+- [valantic-CEC-Deutschland-GmbH/md2docx](https://github.com/valantic-CEC-Deutschland-GmbH/md2docx) - Evaluierte Anforderung für Repository-BeschreibungConverts Markdown to Word (.docx) with valantic CI styles (4 weeks ago)
 - [wesolowski/rafalwesolowski.de](https://github.com/wesolowski/rafalwesolowski.de) -  (3 months ago)
 - [football-betting/macht-api](https://github.com/football-betting/macht-api) -  (4 months ago)
 - [wesolowski/matchvoice](https://github.com/wesolowski/matchvoice) -  (4 months ago)
